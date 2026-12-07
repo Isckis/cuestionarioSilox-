@@ -156,17 +156,20 @@
     let answers = {};
 
     // Cargar las preguntas (versión con archivo externo)
-    async function loadQuiz() {
-      try {
-        const response = await fetch('questions.json');
-        quizData = await response.json();
-        initQuiz();
-      } catch (error) {
-        // Si no encuentra el archivo, puedes pegar el JSON aquí como fallback
-        console.error("No se pudo cargar questions.json", error);
-        alert("Error al cargar las preguntas. Revisa que exista el archivo questions.json");
-      }
-    }
+  async function loadQuiz() {
+  try {
+    // Leer el parámetro de la URL (?libro=kramp)
+    const urlParams = new URLSearchParams(window.location.search);
+    const libro = urlParams.get('libro') || 'vamos-mas-lento'; // valor por defecto
+
+    const response = await fetch(`questions/${libro}.json`);
+    quizData = await response.json();
+    initQuiz();
+  } catch (error) {
+    console.error("No se pudo cargar el cuestionario", error);
+    alert("Error al cargar las preguntas. Revisa que el archivo exista en la carpeta questions.");
+  }
+}
 
     function initQuiz() {
       document.getElementById('quiz-title').textContent = quizData.title;
@@ -236,28 +239,52 @@
     }
 
     function showResults() {
-      let correct = 0;
-      quizData.questions.forEach(q => {
-        if (answers[q.id] === q.correct) correct++;
-      });
+  let correct = 0;
+  quizData.questions.forEach(q => {
+    if (answers[q.id] === q.correct) correct++;
+  });
 
-      const total = quizData.questions.length;
-      const percentage = Math.round((correct / total) * 100);
+  const total = quizData.questions.length;
+  const percentage = Math.round((correct / total) * 100);
+  const scoreText = `${correct}/${total}`;
 
-      document.getElementById('questions-container').style.display = 'none';
-      document.querySelector('.navigation').style.display = 'none';
-      document.getElementById('results').style.display = 'block';
+  // ===============================
+  // GUARDAR MEJOR Y PEOR PUNTAJE
+  // ===============================
+  const urlParams = new URLSearchParams(window.location.search);
+  const libro = urlParams.get('libro');
 
-      document.getElementById('score').textContent = `${correct}/${total}`;
-      
-      let message = '';
-      if (percentage >= 90) message = '¡Excelente trabajo! 🌟 Dominaste el libro.';
-      else if (percentage >= 70) message = '¡Muy bien! 👏 Buen manejo de la lectura.';
-      else if (percentage >= 50) message = 'Bien, pero puedes mejorar. ¡Sigue practicando!';
-      else message = 'Necesitas repasar el libro con más calma. ¡Tú puedes!';
+  if (libro) {
+    const currentScore = correct; // número de respuestas correctas
 
-      document.getElementById('message').textContent = message;
+    // Mejor puntaje
+    const best = localStorage.getItem(`best_${libro}`);
+    if (!best || currentScore > parseInt(best)) {
+      localStorage.setItem(`best_${libro}`, currentScore);
     }
+
+    // Peor puntaje
+    const worst = localStorage.getItem(`worst_${libro}`);
+    if (!worst || currentScore < parseInt(worst)) {
+      localStorage.setItem(`worst_${libro}`, currentScore);
+    }
+  }
+  // ===============================
+
+  document.getElementById('questions-container').style.display = 'none';
+  document.querySelector('.navigation').style.display = 'none';
+  document.getElementById('results').style.display = 'block';
+
+  document.getElementById('score').textContent = scoreText;
+  
+  let message = '';
+  if (percentage >= 90) message = '¡Excelente trabajo! 🌟 Dominaste el libro.';
+  else if (percentage >= 70) message = '¡Muy bien! 👏 Buen manejo de la lectura.';
+  else if (percentage >= 50) message = 'Bien, pero puedes mejorar. ¡Sigue practicando!';
+  else message = 'Necesitas repasar el libro con más calma. ¡Tú puedes!';
+
+  document.getElementById('message').textContent = message;
+}
 
     // Iniciar
     loadQuiz();
