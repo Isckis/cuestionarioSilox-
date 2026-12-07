@@ -1,1 +1,427 @@
-
+{
+  "title": "Kramp",
+  "author": "María José Ferrada",
+  "description": "Cuestionario de comprensión lectora - 3° básico",
+  "questions": [
+    {
+      "id": 1,
+      "category": "Comprensión",
+      "question": "¿Qué productos vendía D de la marca Kramp?",
+      "options": {
+        "a": "Ropa y zapatos",
+        "b": "Clavos, serruchos, martillos, picaportes y ojos mágicos",
+        "c": "Comida y bebidas",
+        "d": "Libros y revistas"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 2,
+      "category": "Comprensión",
+      "question": "¿Con qué importante acontecimiento coincidió el primer intento de venta de D?",
+      "options": {
+        "a": "El día en que el hombre pisó la Luna",
+        "b": "El día de su cumpleaños",
+        "c": "El día del terremoto",
+        "d": "El día de la independencia"
+      },
+      "correct": "a"
+    },
+    {
+      "id": 3,
+      "category": "Comprensión",
+      "question": "¿Cuántas veces pasó D frente a la ferretería antes de atreverse a entrar?",
+      "options": {
+        "a": "Diez veces",
+        "b": "Veinte veces",
+        "c": "Treinta y ocho veces",
+        "d": "Cincuenta veces"
+      },
+      "correct": "c"
+    },
+    {
+      "id": 4,
+      "category": "Comprensión",
+      "question": "¿Cómo se llama la hija de D, quien narra gran parte de la historia?",
+      "options": {
+        "a": "L",
+        "b": "M",
+        "c": "S",
+        "d": "R"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 5,
+      "category": "Comprensión",
+      "question": "¿Qué vehículo compró D para recorrer los pueblos?",
+      "options": {
+        "a": "Una bicicleta",
+        "b": "Una Renoleta",
+        "c": "Un camión grande",
+        "d": "Una moto"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 6,
+      "category": "Comprensión",
+      "question": "Según el consejo del viejo vendedor, ¿qué debían buscar primero al llegar a un pueblo?",
+      "options": {
+        "a": "La iglesia y la plaza",
+        "b": "La cafetería central y el hotel de los vendedores viajeros",
+        "c": "La municipalidad",
+        "d": "La ferretería más grande"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 7,
+      "category": "Comprensión",
+      "question": "¿Por qué M acompañaba a D en los viajes de venta?",
+      "options": {
+        "a": "Porque su madre se lo ordenaba",
+        "b": "Porque se saltaba las clases a escondidas de su madre",
+        "c": "Porque no tenía amigos en el colegio",
+        "d": "Porque D no sabía manejar"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 8,
+      "category": "Comprensión",
+      "question": "¿Qué hacían D y M antes de entrar a una ferretería?",
+      "options": {
+        "a": "Rezaban y pedían suerte",
+        "b": "Verificaban que los zapatos estuvieran brillantes y encendían un cigarrillo",
+        "c": "Comían algo dulce",
+        "d": "Llamaban a la madre"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 9,
+      "category": "Comprensión",
+      "question": "¿Quién era E en la historia?",
+      "options": {
+        "a": "Un vendedor de plásticos",
+        "b": "Un fotógrafo que viajaba con ellos",
+        "c": "El dueño de Kramp",
+        "d": "El hermano de D"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 10,
+      "category": "Comprensión",
+      "question": "¿Qué truco usaban a veces los vendedores con las boletas de hoteles y cafeterías?",
+      "options": {
+        "a": "Pedir descuento por volumen",
+        "b": "Pasar dos consumos por uno para que la empresa pagara también los del acompañante",
+        "c": "No pagar nunca",
+        "d": "Cambiar la fecha de la boleta"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 11,
+      "category": "Comprensión",
+      "question": "¿Cómo describe el viejo vendedor a los pueblos?",
+      "options": {
+        "a": "Como lugares hermosos y alegres",
+        "b": "Como pueblos malditos de naturaleza imposible de cambiar",
+        "c": "Como ciudades modernas",
+        "d": "Como lugares llenos de oportunidades"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 12,
+      "category": "Comprensión",
+      "question": "¿Qué pensó D al ver a Neil Armstrong pisar la Luna?",
+      "options": {
+        "a": "Que el espacio era peligroso",
+        "b": "Que con decisión y el traje adecuado todo era posible",
+        "c": "Que nunca llegaría a la Luna",
+        "d": "Que debía estudiar astronomía"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 13,
+      "category": "Comprensión",
+      "question": "¿Qué le pasaba a las ventas de D hacia el final de la historia?",
+      "options": {
+        "a": "Mejoraban mucho",
+        "b": "La empresa Kramp cerró su filial y los productos dejaron de existir",
+        "c": "Vendía solo a grandes ciudades",
+        "d": "Se dedicó a vender comida"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 14,
+      "category": "Comprensión",
+      "question": "Cuando M vuelve a acompañar a D siendo más grande, ¿qué ocurre en las ferreterías?",
+      "options": {
+        "a": "La reciben con alegría",
+        "b": "Su cuerpo ya es demasiado grande y resulta invisible para los encargados",
+        "c": "Le ofrecen trabajo fijo",
+        "d": "Le regalan productos"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 15,
+      "category": "Comprensión",
+      "question": "¿Qué libro lleva M en uno de los últimos viajes con D?",
+      "options": {
+        "a": "El Principito",
+        "b": "Los viajes de Gulliver",
+        "c": "Cien años de soledad",
+        "d": "Harry Potter"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 16,
+      "category": "Comprensión",
+      "question": "¿Cómo se sentía M respecto a las mentiras de D sobre los productos Kramp al final?",
+      "options": {
+        "a": "Mucha rabia y odio",
+        "b": "Un vacío que se convirtió en un agujero",
+        "c": "Alegría porque todo seguía igual",
+        "d": "Indiferencia total"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 17,
+      "category": "Comprensión",
+      "question": "¿Qué hacía D con los pueblos que no tenían ferretería?",
+      "options": {
+        "a": "Los evitaba completamente",
+        "b": "A veces llevaba al fotógrafo E y él iba al pueblo de al lado a vender",
+        "c": "Construía una ferretería nueva",
+        "d": "Se quedaba varios días hasta que abrieran una"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 18,
+      "category": "Comprensión",
+      "question": "¿Por qué M empezó a mejorar sus notas y modales en cierto momento de la historia?",
+      "options": {
+        "a": "Porque quería ser la mejor de la clase",
+        "b": "Porque sintió que debía cambiar de bando para sobrevivir",
+        "c": "Porque su madre la castigó",
+        "d": "Porque D se lo pidió"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 19,
+      "category": "Comprensión",
+      "question": "¿Qué encontró M cuando fue a comprar clavos y un martillo Kramp tiempo después?",
+      "options": {
+        "a": "Que habían subido mucho de precio",
+        "b": "Que la empresa había cerrado su filial años atrás y ya no los vendían",
+        "c": "Que había una oferta especial",
+        "d": "Que el dependiente era amigo de D"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 20,
+      "category": "Comprensión",
+      "question": "¿Cómo describe M la familia de vendedores viajeros?",
+      "options": {
+        "a": "Como una familia muy unida de sangre",
+        "b": "Como una familia flotante, sin parientes y por eso más soportable",
+        "c": "Como enemigos que se competían",
+        "d": "Como un grupo de desconocidos que nunca hablaban"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 21,
+      "category": "Orden cronológico",
+      "question": "Ordena estos hechos del comienzo del libro:\n1. D compra una Renoleta.\n2. D pasa 38 veces frente a la ferretería.\n3. El hombre pisa la Luna.\n4. D obtiene su carnet de viajante.",
+      "options": {
+        "a": "3 – 2 – 4 – 1",
+        "b": "2 – 3 – 1 – 4",
+        "c": "3 – 2 – 1 – 4",
+        "d": "2 – 3 – 4 – 1"
+      },
+      "correct": "a"
+    },
+    {
+      "id": 22,
+      "category": "Orden cronológico",
+      "question": "Ordena lo que ocurre cuando M empieza a acompañar a D:\n1. M adquiere el derecho de fumar el cigarrillo de la suerte.\n2. Verifican que los zapatos estén brillantes.\n3. M se salta clases a escondidas.\n4. Entran juntos a las ferreterías.",
+      "options": {
+        "a": "3 – 2 – 4 – 1",
+        "b": "2 – 3 – 1 – 4",
+        "c": "3 – 1 – 2 – 4",
+        "d": "1 – 3 – 2 – 4"
+      },
+      "correct": "a"
+    },
+    {
+      "id": 23,
+      "category": "Orden cronológico",
+      "question": "Ordena estos acontecimientos:\n1. D lleva a E a un pueblo sin ferretería.\n2. Ven la película 2001: Odisea del espacio.\n3. E fotografía álamos y habla de la luz.\n4. D y M forman un sistema de trabajo.",
+      "options": {
+        "a": "4 – 2 – 1 – 3",
+        "b": "2 – 4 – 1 – 3",
+        "c": "4 – 1 – 2 – 3",
+        "d": "2 – 1 – 4 – 3"
+      },
+      "correct": "a"
+    },
+    {
+      "id": 24,
+      "category": "Orden cronológico",
+      "question": "Ordena el final de la historia:\n1. M descubre que Kramp ya no existe.\n2. M vuelve a viajar con D siendo más grande.\n3. M siente un gran vacío.\n4. M se queda esperando en la plaza mientras D intenta vender.",
+      "options": {
+        "a": "2 – 1 – 3 – 4",
+        "b": "1 – 2 – 4 – 3",
+        "c": "2 – 4 – 1 – 3",
+        "d": "1 – 3 – 2 – 4"
+      },
+      "correct": "a"
+    },
+    {
+      "id": 25,
+      "category": "Orden cronológico",
+      "question": "Ordena estos hechos de la vida de M:\n1. Mejora sus notas y pasa más tiempo con su hermana.\n2. Acompaña a D de niña saltándose clases.\n3. Viaja de nuevo con D ya más grande.\n4. Siente que su cuerpo ya no encaja en el personaje de ayudante.",
+      "options": {
+        "a": "2 – 1 – 3 – 4",
+        "b": "2 – 3 – 4 – 1",
+        "c": "1 – 2 – 3 – 4",
+        "d": "2 – 1 – 4 – 3"
+      },
+      "correct": "a"
+    },
+    {
+      "id": 26,
+      "category": "Lenguaje",
+      "question": "¿Quién narra la mayor parte de la historia?",
+      "options": {
+        "a": "Un narrador externo que todo lo sabe",
+        "b": "La hija de D (M), en primera persona",
+        "c": "El padre D",
+        "d": "La madre de M"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 27,
+      "category": "Lenguaje",
+      "question": "¿Qué tipo de texto es principalmente este libro?",
+      "options": {
+        "a": "Un cuento de hadas",
+        "b": "Una novela realista contada desde la mirada de una niña que crece",
+        "c": "Una poesía larga",
+        "d": "Un libro de instrucciones"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 28,
+      "category": "Lenguaje",
+      "question": "Cuando el texto dice que los pueblos “recuperaban su virginidad cada treinta días”, ¿qué significa?",
+      "options": {
+        "a": "Que se limpiaban con agua",
+        "b": "Que volvían a estar listos para ser “conquistados” de nuevo por los vendedores",
+        "c": "Que nacían pueblos nuevos",
+        "d": "Que se ponían muy bonitos"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 29,
+      "category": "Lenguaje",
+      "question": "¿Qué recurso usa mucho la autora para mostrar cómo veía M el mundo de los vendedores?",
+      "options": {
+        "a": "Solo diálogos de adultos",
+        "b": "Comparaciones y metáforas (como llamar “familia flotante” a los vendedores)",
+        "c": "Muchas listas de números",
+        "d": "Descripciones de animales"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 30,
+      "category": "Lenguaje",
+      "question": "La expresión “el cigarrillo de la suerte” es un ejemplo de:",
+      "options": {
+        "a": "Una orden estricta",
+        "b": "Una costumbre o ritual que D y M compartían antes de vender",
+        "c": "Un producto que vendían",
+        "d": "Un castigo"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 31,
+      "category": "Análisis profundo",
+      "question": "¿Por qué crees que M seguía acompañando a D aunque tenía que mentirle a su madre?",
+      "options": {
+        "a": "Porque odiaba el colegio",
+        "b": "Porque en esos viajes se sentía importante, útil y parte de un mundo secreto con su padre",
+        "c": "Porque D la obligaba siempre",
+        "d": "Porque quería ganar dinero para ella"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 32,
+      "category": "Análisis profundo",
+      "question": "¿Qué revela el hecho de que D siguiera intentando vender productos Kramp aunque ya no existían?",
+      "options": {
+        "a": "Que era un hombre muy mentiroso y malo",
+        "b": "Que le costaba aceptar el final de una etapa y seguía aferrado a la identidad que había construido como vendedor",
+        "c": "Que no se había enterado del cierre",
+        "d": "Que quería engañar a su hija"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 33,
+      "category": "Análisis profundo",
+      "question": "¿Por qué M se siente “invisible” cuando vuelve a las ferreterías siendo más grande?",
+      "options": {
+        "a": "Porque los encargados no la conocían",
+        "b": "Porque ya no cabía en el papel de la niña ayudante que antes funcionaba, y eso le mostraba que había crecido y ese mundo ya no era el mismo",
+        "c": "Porque estaba muy callada",
+        "d": "Porque vestía ropa oscura"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 34,
+      "category": "Análisis profundo",
+      "question": "La autora muestra pueblos “llenos de fantasmas”. ¿Qué podría simbolizar eso además de casas abandonadas?",
+      "options": {
+        "a": "Que había fantasmas de verdad",
+        "b": "Los recuerdos, las vidas pasadas y las historias que se quedan en los lugares cuando las personas se van o las cosas cambian",
+        "c": "Que los pueblos eran peligrosos",
+        "d": "Que a M le gustaban las historias de terror"
+      },
+      "correct": "b"
+    },
+    {
+      "id": 35,
+      "category": "Análisis profundo",
+      "question": "Al final M siente un vacío. ¿Qué aprendizaje importante sobre crecer y las relaciones se puede sacar de esa sensación?",
+      "options": {
+        "a": "Que es mejor no querer a nadie",
+        "b": "Que a veces las personas que queremos no pueden darnos todo lo que necesitamos, y crecer implica aceptar esa distancia sin dejar de quererlas",
+        "c": "Que D era una mala persona",
+        "d": "Que M debería haber dejado de viajar mucho antes"
+      },
+      "correct": "b"
+    }
+  ]
+}
